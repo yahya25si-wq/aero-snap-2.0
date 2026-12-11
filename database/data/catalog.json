@@ -1,0 +1,1923 @@
+{
+ "layouts": [
+  {
+   "slug": "1-single",
+   "name": "1 Foto",
+   "subtitle": "Satu foto potret",
+   "tier": "free",
+   "config": {
+    "cols": 1,
+    "rows": 1,
+    "unit": [
+     540,
+     720
+    ],
+    "cells": [
+     [
+      0,
+      0,
+      1,
+      1
+     ]
+    ],
+    "footer": 0,
+    "gap": 16,
+    "pad": 40
+   },
+   "sort_order": 0
+  },
+  {
+   "slug": "2-horizontal",
+   "name": "2 Foto — Horizontal",
+   "subtitle": "Berdampingan",
+   "tier": "free",
+   "config": {
+    "cols": 2,
+    "rows": 1,
+    "unit": [
+     540,
+     720
+    ],
+    "cells": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1
+     ]
+    ],
+    "footer": 0,
+    "gap": 16,
+    "pad": 40
+   },
+   "sort_order": 1
+  },
+  {
+   "slug": "2-vertical",
+   "name": "2 Foto — Vertikal",
+   "subtitle": "Bersusun",
+   "tier": "free",
+   "config": {
+    "cols": 1,
+    "rows": 2,
+    "unit": [
+     540,
+     720
+    ],
+    "cells": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ]
+    ],
+    "footer": 0,
+    "gap": 16,
+    "pad": 40
+   },
+   "sort_order": 2
+  },
+  {
+   "slug": "3-vertical",
+   "name": "3 Foto — Vertikal",
+   "subtitle": "Bersusun",
+   "tier": "free",
+   "config": {
+    "cols": 1,
+    "rows": 3,
+    "unit": [
+     540,
+     720
+    ],
+    "cells": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      2,
+      1,
+      1
+     ]
+    ],
+    "footer": 0,
+    "gap": 16,
+    "pad": 40
+   },
+   "sort_order": 3
+  },
+  {
+   "slug": "3-horizontal",
+   "name": "3 Foto — Horizontal",
+   "subtitle": "Berdampingan",
+   "tier": "free",
+   "config": {
+    "cols": 3,
+    "rows": 1,
+    "unit": [
+     540,
+     720
+    ],
+    "cells": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      2,
+      0,
+      1,
+      1
+     ]
+    ],
+    "footer": 0,
+    "gap": 16,
+    "pad": 40
+   },
+   "sort_order": 4
+  },
+  {
+   "slug": "4-vertical",
+   "name": "4 Foto — Strip Vertikal",
+   "subtitle": "Strip tegak",
+   "tier": "free",
+   "config": {
+    "cols": 1,
+    "rows": 4,
+    "unit": [
+     540,
+     720
+    ],
+    "cells": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      2,
+      1,
+      1
+     ],
+     [
+      0,
+      3,
+      1,
+      1
+     ]
+    ],
+    "footer": 0,
+    "gap": 16,
+    "pad": 40
+   },
+   "sort_order": 5
+  },
+  {
+   "slug": "4-grid",
+   "name": "4 Foto — 2 × 2",
+   "subtitle": "Kotak",
+   "tier": "free",
+   "config": {
+    "cols": 2,
+    "rows": 2,
+    "unit": [
+     540,
+     720
+    ],
+    "cells": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    "footer": 0,
+    "gap": 16,
+    "pad": 40
+   },
+   "sort_order": 6
+  },
+  {
+   "slug": "4-horizontal",
+   "name": "4 Foto — Strip Horizontal",
+   "subtitle": "Strip mendatar",
+   "tier": "free",
+   "config": {
+    "cols": 4,
+    "rows": 1,
+    "unit": [
+     540,
+     720
+    ],
+    "cells": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      2,
+      0,
+      1,
+      1
+     ],
+     [
+      3,
+      0,
+      1,
+      1
+     ]
+    ],
+    "footer": 0,
+    "gap": 16,
+    "pad": 40
+   },
+   "sort_order": 7
+  },
+  {
+   "slug": "6-grid",
+   "name": "6 Foto — 2 × 3",
+   "subtitle": "Grid tinggi",
+   "tier": "free",
+   "config": {
+    "cols": 2,
+    "rows": 3,
+    "unit": [
+     540,
+     720
+    ],
+    "cells": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      2,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1,
+      1
+     ]
+    ],
+    "footer": 0,
+    "gap": 16,
+    "pad": 40
+   },
+   "sort_order": 8
+  },
+  {
+   "slug": "6-horizontal",
+   "name": "6 Foto — 3 × 2",
+   "subtitle": "Grid lebar",
+   "tier": "free",
+   "config": {
+    "cols": 3,
+    "rows": 2,
+    "unit": [
+     540,
+     720
+    ],
+    "cells": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      2,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      2,
+      1,
+      1,
+      1
+     ]
+    ],
+    "footer": 0,
+    "gap": 16,
+    "pad": 40
+   },
+   "sort_order": 9
+  },
+  {
+   "slug": "8-grid",
+   "name": "8 Foto — 2 × 4",
+   "subtitle": "Grid tinggi",
+   "tier": "pro",
+   "config": {
+    "cols": 2,
+    "rows": 4,
+    "unit": [
+     540,
+     720
+    ],
+    "cells": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      2,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1,
+      1
+     ],
+     [
+      0,
+      3,
+      1,
+      1
+     ],
+     [
+      1,
+      3,
+      1,
+      1
+     ]
+    ],
+    "footer": 0,
+    "gap": 12,
+    "pad": 32
+   },
+   "sort_order": 10
+  },
+  {
+   "slug": "9-grid",
+   "name": "9 Foto — 3 × 3",
+   "subtitle": "Grid kotak",
+   "tier": "pro",
+   "config": {
+    "cols": 3,
+    "rows": 3,
+    "unit": [
+     540,
+     720
+    ],
+    "cells": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      1,
+      0,
+      1,
+      1
+     ],
+     [
+      2,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      1,
+      1,
+      1,
+      1
+     ],
+     [
+      2,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      2,
+      1,
+      1
+     ],
+     [
+      1,
+      2,
+      1,
+      1
+     ],
+     [
+      2,
+      2,
+      1,
+      1
+     ]
+    ],
+    "footer": 0,
+    "gap": 12,
+    "pad": 32
+   },
+   "sort_order": 11
+  },
+  {
+   "slug": "polaroid",
+   "name": "Polaroid",
+   "subtitle": "Satu foto, caption lebar",
+   "tier": "pro",
+   "config": {
+    "cols": 1,
+    "rows": 1,
+    "unit": [
+     600,
+     600
+    ],
+    "cells": [
+     [
+      0,
+      0,
+      1,
+      1
+     ]
+    ],
+    "footer": 200,
+    "gap": 16,
+    "pad": 44
+   },
+   "sort_order": 12
+  },
+  {
+   "slug": "classic-strip",
+   "name": "Photostrip Klasik",
+   "subtitle": "4 foto dengan caption",
+   "tier": "pro",
+   "config": {
+    "cols": 1,
+    "rows": 4,
+    "unit": [
+     480,
+     360
+    ],
+    "cells": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      2,
+      1,
+      1
+     ],
+     [
+      0,
+      3,
+      1,
+      1
+     ]
+    ],
+    "footer": 150,
+    "gap": 14,
+    "pad": 36
+   },
+   "sort_order": 13
+  },
+  {
+   "slug": "premium-strip",
+   "name": "Photostrip Premium",
+   "subtitle": "3 foto kotak, footer lebar",
+   "tier": "premium",
+   "config": {
+    "cols": 1,
+    "rows": 3,
+    "unit": [
+     540,
+     540
+    ],
+    "cells": [
+     [
+      0,
+      0,
+      1,
+      1
+     ],
+     [
+      0,
+      1,
+      1,
+      1
+     ],
+     [
+      0,
+      2,
+      1,
+      1
+     ]
+    ],
+    "footer": 230,
+    "gap": 18,
+    "pad": 44
+   },
+   "sort_order": 14
+  },
+  {
+   "slug": "collage-5",
+   "name": "Kolase — 1 + 4",
+   "subtitle": "Foto utama + empat kecil",
+   "tier": "premium",
+   "config": {
+    "cols": 4,
+    "rows": 4,
+    "unit": [
+     270,
+     360
+    ],
+    "cells": [
+     [
+      0,
+      0,
+      4,
+      3
+     ],
+     [
+      0,
+      3,
+      1,
+      1
+     ],
+     [
+      1,
+      3,
+      1,
+      1
+     ],
+     [
+      2,
+      3,
+      1,
+      1
+     ],
+     [
+      3,
+      3,
+      1,
+      1
+     ]
+    ],
+    "footer": 0,
+    "gap": 14,
+    "pad": 36
+   },
+   "sort_order": 15
+  }
+ ],
+ "filters": [
+  {
+   "slug": "original",
+   "name": "Asli",
+   "tier": "free",
+   "config": {},
+   "sort_order": 0
+  },
+  {
+   "slug": "bright",
+   "name": "Cerah",
+   "tier": "free",
+   "config": {
+    "b": 0.08,
+    "c": 0.04,
+    "s": 0.1,
+    "e": 0.15
+   },
+   "sort_order": 1
+  },
+  {
+   "slug": "warm",
+   "name": "Hangat",
+   "tier": "free",
+   "config": {
+    "t": 0.35,
+    "s": 0.08,
+    "b": 0.02
+   },
+   "sort_order": 2
+  },
+  {
+   "slug": "bw",
+   "name": "Hitam Putih",
+   "tier": "free",
+   "config": {
+    "gray": 1,
+    "c": 0.18
+   },
+   "sort_order": 3
+  },
+  {
+   "slug": "cool",
+   "name": "Dingin",
+   "tier": "pro",
+   "config": {
+    "t": -0.35,
+    "s": 0.05,
+    "b": 0.02
+   },
+   "sort_order": 4
+  },
+  {
+   "slug": "vintage",
+   "name": "Vintage",
+   "tier": "pro",
+   "config": {
+    "sepia": 0.45,
+    "c": -0.05,
+    "fade": 0.1,
+    "t": 0.12,
+    "vignette": 0.35,
+    "grain": 0.05
+   },
+   "sort_order": 5
+  },
+  {
+   "slug": "retro",
+   "name": "Retro",
+   "tier": "pro",
+   "config": {
+    "s": 0.25,
+    "c": 0.12,
+    "t": 0.2,
+    "tint": [
+     255,
+     170,
+     120,
+     0.1
+    ],
+    "vignette": 0.25
+   },
+   "sort_order": 6
+  },
+  {
+   "slug": "soft",
+   "name": "Lembut",
+   "tier": "pro",
+   "config": {
+    "c": -0.18,
+    "b": 0.06,
+    "s": -0.05,
+    "fade": 0.12
+   },
+   "sort_order": 7
+  },
+  {
+   "slug": "contrast",
+   "name": "Kontras",
+   "tier": "pro",
+   "config": {
+    "c": 0.4,
+    "s": 0.12
+   },
+   "sort_order": 8
+  },
+  {
+   "slug": "film",
+   "name": "Film",
+   "tier": "premium",
+   "config": {
+    "c": 0.15,
+    "s": -0.12,
+    "fade": 0.14,
+    "tint": [
+     20,
+     60,
+     70,
+     0.1
+    ],
+    "vignette": 0.3,
+    "grain": 0.09
+   },
+   "sort_order": 9
+  },
+  {
+   "slug": "dreamy",
+   "name": "Mimpi",
+   "tier": "premium",
+   "config": {
+    "b": 0.1,
+    "c": -0.14,
+    "s": 0.12,
+    "fade": 0.16,
+    "tint": [
+     255,
+     190,
+     230,
+     0.12
+    ],
+    "vignette": 0.15
+   },
+   "sort_order": 10
+  }
+ ],
+ "frames": [
+  {
+   "slug": "classic-white",
+   "name": "Putih Klasik",
+   "category": "Klasik",
+   "tier": "free",
+   "painter": "plain",
+   "config": {
+    "colors": [
+     "#FFFFFF",
+     "#243B53",
+     "#243B53",
+     "#243B53"
+    ],
+    "t": 14
+   },
+   "sort_order": 0
+  },
+  {
+   "slug": "classic-black",
+   "name": "Hitam Klasik",
+   "category": "Klasik",
+   "tier": "free",
+   "painter": "plain",
+   "config": {
+    "colors": [
+     "#111827",
+     "#F9FAFB",
+     "#F9FAFB",
+     "#F9FAFB"
+    ],
+    "t": 14
+   },
+   "sort_order": 1
+  },
+  {
+   "slug": "classic-cream",
+   "name": "Krem Klasik",
+   "category": "Klasik",
+   "tier": "free",
+   "painter": "keyline",
+   "config": {
+    "colors": [
+     "#FBF7EE",
+     "#C9B89A",
+     "#C9B89A",
+     "#6B5B45"
+    ],
+    "t": 6
+   },
+   "sort_order": 2
+  },
+  {
+   "slug": "classic-double",
+   "name": "Garis Ganda",
+   "category": "Klasik",
+   "tier": "free",
+   "painter": "double",
+   "config": {
+    "colors": [
+     "#FFFFFF",
+     "#243B53",
+     "#243B53",
+     "#243B53"
+    ],
+    "t": 5
+   },
+   "sort_order": 3
+  },
+  {
+   "slug": "mini-mist",
+   "name": "Kabut Biru",
+   "category": "Minimalis",
+   "tier": "free",
+   "painter": "plain",
+   "config": {
+    "colors": [
+     "#EAF4FF",
+     "#326FA6",
+     "#326FA6",
+     "#243B53"
+    ],
+    "t": 14
+   },
+   "sort_order": 4
+  },
+  {
+   "slug": "mini-line",
+   "name": "Garis Tipis",
+   "category": "Minimalis",
+   "tier": "free",
+   "painter": "keyline",
+   "config": {
+    "colors": [
+     "#FFFFFF",
+     "#326FA6",
+     "#326FA6",
+     "#243B53"
+    ],
+    "t": 4
+   },
+   "sort_order": 5
+  },
+  {
+   "slug": "mini-grey",
+   "name": "Abu Lembut",
+   "category": "Minimalis",
+   "tier": "free",
+   "painter": "keyline",
+   "config": {
+    "colors": [
+     "#F1F3F5",
+     "#ADB5BD",
+     "#ADB5BD",
+     "#495057"
+    ],
+    "t": 4
+   },
+   "sort_order": 6
+  },
+  {
+   "slug": "pastel-pink",
+   "name": "Titik Pink",
+   "category": "Pastel",
+   "tier": "free",
+   "painter": "dots",
+   "config": {
+    "colors": [
+     "#FDE4EC",
+     "#F7B6CE",
+     "#F7B6CE",
+     "#9B4E6B"
+    ],
+    "t": 14
+   },
+   "sort_order": 7
+  },
+  {
+   "slug": "pastel-lavender",
+   "name": "Garis Lavender",
+   "category": "Pastel",
+   "tier": "pro",
+   "painter": "stripes",
+   "config": {
+    "colors": [
+     "#E9E4FA",
+     "#CFC6F4",
+     "#CFC6F4",
+     "#5B4E9A"
+    ],
+    "t": 14
+   },
+   "sort_order": 8
+  },
+  {
+   "slug": "pastel-mint",
+   "name": "Papan Mint",
+   "category": "Pastel",
+   "tier": "pro",
+   "painter": "checker",
+   "config": {
+    "colors": [
+     "#E2F5EC",
+     "#BDE6D2",
+     "#BDE6D2",
+     "#2F6B52"
+    ],
+    "t": 14
+   },
+   "sort_order": 9
+  },
+  {
+   "slug": "pastel-peach",
+   "name": "Persik Cerah",
+   "category": "Pastel",
+   "tier": "pro",
+   "painter": "gradient",
+   "config": {
+    "colors": [
+     "#FFE8D6",
+     "#FFC9D6",
+     "#FFC9D6",
+     "#9A5A4A"
+    ],
+    "t": 14
+   },
+   "sort_order": 10
+  },
+  {
+   "slug": "blue-classic",
+   "name": "Biru Klasik",
+   "category": "Koleksi Biru",
+   "tier": "free",
+   "painter": "double",
+   "config": {
+    "colors": [
+     "#CFE5FA",
+     "#326FA6",
+     "#326FA6",
+     "#243B53"
+    ],
+    "t": 7
+   },
+   "sort_order": 11
+  },
+  {
+   "slug": "blue-sky",
+   "name": "Langit Biru",
+   "category": "Koleksi Biru",
+   "tier": "free",
+   "painter": "gradient",
+   "config": {
+    "colors": [
+     "#EAF4FF",
+     "#8DBCE5",
+     "#8DBCE5",
+     "#243B53"
+    ],
+    "t": 14
+   },
+   "sort_order": 12
+  },
+  {
+   "slug": "blue-ocean",
+   "name": "Samudra",
+   "category": "Koleksi Biru",
+   "tier": "pro",
+   "painter": "gradient",
+   "config": {
+    "colors": [
+     "#326FA6",
+     "#243B53",
+     "#243B53",
+     "#FFFFFF"
+    ],
+    "t": 14
+   },
+   "sort_order": 13
+  },
+  {
+   "slug": "blue-dots",
+   "name": "Titik Biru",
+   "category": "Koleksi Biru",
+   "tier": "pro",
+   "painter": "dots",
+   "config": {
+    "colors": [
+     "#326FA6",
+     "#8DBCE5",
+     "#8DBCE5",
+     "#FFFFFF"
+    ],
+    "t": 14
+   },
+   "sort_order": 14
+  },
+  {
+   "slug": "blue-stripes",
+   "name": "Garis Biru",
+   "category": "Koleksi Biru",
+   "tier": "pro",
+   "painter": "stripes",
+   "config": {
+    "colors": [
+     "#EAF4FF",
+     "#CFE5FA",
+     "#CFE5FA",
+     "#326FA6"
+    ],
+    "t": 14
+   },
+   "sort_order": 15
+  },
+  {
+   "slug": "blue-stars",
+   "name": "Bintang Malam",
+   "category": "Koleksi Biru",
+   "tier": "pro",
+   "painter": "stars",
+   "config": {
+    "colors": [
+     "#243B53",
+     "#CFE5FA",
+     "#8DBCE5",
+     "#FFFFFF"
+    ],
+    "t": 14
+   },
+   "sort_order": 16
+  },
+  {
+   "slug": "blue-art",
+   "name": "Biru Artistik",
+   "category": "Koleksi Biru",
+   "tier": "free",
+   "painter": "image",
+   "config": {
+    "colors": [
+     "#FFFFFF",
+     "#326FA6",
+     "#326FA6",
+     "#243B53"
+    ],
+    "t": 0,
+    "src": "/images/frames/frame-blue.png"
+   },
+   "sort_order": 17
+  },
+  {
+   "slug": "romantic-hearts",
+   "name": "Penuh Hati",
+   "category": "Romantis",
+   "tier": "pro",
+   "painter": "hearts",
+   "config": {
+    "colors": [
+     "#FFE3EC",
+     "#F06292",
+     "#F8A5C2",
+     "#8E2457"
+    ],
+    "t": 14
+   },
+   "sort_order": 18
+  },
+  {
+   "slug": "romantic-blush",
+   "name": "Merona",
+   "category": "Romantis",
+   "tier": "pro",
+   "painter": "gradient",
+   "config": {
+    "colors": [
+     "#FFF1F5",
+     "#F9C5D5",
+     "#F9C5D5",
+     "#8E2457"
+    ],
+    "t": 14
+   },
+   "sort_order": 19
+  },
+  {
+   "slug": "romantic-night",
+   "name": "Cinta Tengah Malam",
+   "category": "Romantis",
+   "tier": "premium",
+   "painter": "hearts",
+   "config": {
+    "colors": [
+     "#3B1F3F",
+     "#F48FB1",
+     "#CE93D8",
+     "#FDE4EC"
+    ],
+    "t": 14
+   },
+   "sort_order": 20
+  },
+  {
+   "slug": "vintage-sepia",
+   "name": "Sepia",
+   "category": "Vintage",
+   "tier": "pro",
+   "painter": "vintage",
+   "config": {
+    "colors": [
+     "#E9D9B8",
+     "#8C6A3F",
+     "#8C6A3F",
+     "#5A4326"
+    ],
+    "t": 14
+   },
+   "sort_order": 21
+  },
+  {
+   "slug": "vintage-film",
+   "name": "Rol Film",
+   "category": "Vintage",
+   "tier": "pro",
+   "painter": "film",
+   "config": {
+    "colors": [
+     "#1A1A1A",
+     "#F5E7C8",
+     "#F5E7C8",
+     "#F5E7C8"
+    ],
+    "t": 14
+   },
+   "sort_order": 22
+  },
+  {
+   "slug": "vintage-tape",
+   "name": "Kenangan Lakban",
+   "category": "Vintage",
+   "tier": "premium",
+   "painter": "tape",
+   "config": {
+    "colors": [
+     "#F3ECDD",
+     "#E8C547",
+     "#D98E73",
+     "#5A4326"
+    ],
+    "t": 14
+   },
+   "sort_order": 23
+  },
+  {
+   "slug": "birthday-bunting",
+   "name": "Bendera Pesta",
+   "category": "Ulang Tahun",
+   "tier": "pro",
+   "painter": "bunting",
+   "config": {
+    "colors": [
+     "#FFF4D6",
+     "#326FA6",
+     "#F7B6CE",
+     "#243B53"
+    ],
+    "t": 14
+   },
+   "sort_order": 24
+  },
+  {
+   "slug": "birthday-confetti",
+   "name": "Konfeti",
+   "category": "Ulang Tahun",
+   "tier": "pro",
+   "painter": "confetti",
+   "config": {
+    "colors": [
+     "#E7F1FF",
+     "#326FA6",
+     "#F7B6CE",
+     "#243B53"
+    ],
+    "t": 14
+   },
+   "sort_order": 25
+  },
+  {
+   "slug": "birthday-blue-art",
+   "name": "Ultah Biru Artistik",
+   "category": "Ulang Tahun",
+   "tier": "free",
+   "painter": "image",
+   "config": {
+    "colors": [
+     "#FFFFFF",
+     "#326FA6",
+     "#326FA6",
+     "#243B53"
+    ],
+    "t": 0,
+    "src": "/images/frames/frame-blue-birtday.png"
+   },
+   "sort_order": 26
+  },
+  {
+   "slug": "party-neon",
+   "name": "Pesta Neon",
+   "category": "Pesta",
+   "tier": "premium",
+   "painter": "confetti",
+   "config": {
+    "colors": [
+     "#1B1B3A",
+     "#FF4FA3",
+     "#4FD1FF",
+     "#FFFFFF"
+    ],
+    "t": 14
+   },
+   "sort_order": 27
+  },
+  {
+   "slug": "party-disco",
+   "name": "Lantai Disko",
+   "category": "Pesta",
+   "tier": "premium",
+   "painter": "checker",
+   "config": {
+    "colors": [
+     "#243B53",
+     "#326FA6",
+     "#326FA6",
+     "#FFFFFF"
+    ],
+    "t": 14
+   },
+   "sort_order": 28
+  },
+  {
+   "slug": "floral-garden",
+   "name": "Taman Bunga",
+   "category": "Bunga",
+   "tier": "pro",
+   "painter": "flowers",
+   "config": {
+    "colors": [
+     "#FFF0F5",
+     "#F48FB1",
+     "#7CC47F",
+     "#8E2457"
+    ],
+    "t": 14
+   },
+   "sort_order": 29
+  },
+  {
+   "slug": "floral-meadow",
+   "name": "Padang Bunga",
+   "category": "Bunga",
+   "tier": "pro",
+   "painter": "flowers",
+   "config": {
+    "colors": [
+     "#EAF7E4",
+     "#FFD54F",
+     "#7CC47F",
+     "#2F6B3A"
+    ],
+    "t": 14
+   },
+   "sort_order": 30
+  },
+  {
+   "slug": "floral-lavender",
+   "name": "Lavender Mekar",
+   "category": "Bunga",
+   "tier": "premium",
+   "painter": "flowers",
+   "config": {
+    "colors": [
+     "#EEE8FB",
+     "#9D8DDB",
+     "#B39DDB",
+     "#4A3F8A"
+    ],
+    "t": 14
+   },
+   "sort_order": 31
+  },
+  {
+   "slug": "cute-scallop",
+   "name": "Renda Imut",
+   "category": "Imut",
+   "tier": "pro",
+   "painter": "scallop",
+   "config": {
+    "colors": [
+     "#FFE9F3",
+     "#F7B6CE",
+     "#F7B6CE",
+     "#9B4E6B"
+    ],
+    "t": 14
+   },
+   "sort_order": 32
+  },
+  {
+   "slug": "cute-tape",
+   "name": "Washi Tape",
+   "category": "Imut",
+   "tier": "pro",
+   "painter": "tape",
+   "config": {
+    "colors": [
+     "#FFF9E5",
+     "#8DBCE5",
+     "#F7B6CE",
+     "#243B53"
+    ],
+    "t": 14
+   },
+   "sort_order": 33
+  },
+  {
+   "slug": "cute-stars",
+   "name": "Bintang Kecil",
+   "category": "Imut",
+   "tier": "pro",
+   "painter": "stars",
+   "config": {
+    "colors": [
+     "#FFF6D5",
+     "#FFC83D",
+     "#F7B6CE",
+     "#7A5A00"
+    ],
+    "t": 14
+   },
+   "sort_order": 34
+  },
+  {
+   "slug": "season-snow",
+   "name": "Salju",
+   "category": "Musiman",
+   "tier": "pro",
+   "painter": "snow",
+   "config": {
+    "colors": [
+     "#DCEBFA",
+     "#FFFFFF",
+     "#8DBCE5",
+     "#243B53"
+    ],
+    "t": 14
+   },
+   "sort_order": 35
+  },
+  {
+   "slug": "season-autumn",
+   "name": "Daun Gugur",
+   "category": "Musiman",
+   "tier": "pro",
+   "painter": "leaves",
+   "config": {
+    "colors": [
+     "#FBE9D0",
+     "#D2691E",
+     "#E0A030",
+     "#6B3A12"
+    ],
+    "t": 14
+   },
+   "sort_order": 36
+  },
+  {
+   "slug": "season-holiday",
+   "name": "Liburan Akhir Tahun",
+   "category": "Musiman",
+   "tier": "premium",
+   "painter": "bunting",
+   "config": {
+    "colors": [
+     "#FFF5F5",
+     "#C62828",
+     "#2E7D32",
+     "#7F1D1D"
+    ],
+    "t": 14
+   },
+   "sort_order": 37
+  },
+  {
+   "slug": "premium-gold",
+   "name": "Emas Foil",
+   "category": "Eksklusif Premium",
+   "tier": "premium",
+   "painter": "foil",
+   "config": {
+    "colors": [
+     "#1F2A44",
+     "#F6D77A",
+     "#B8860B",
+     "#F6D77A"
+    ],
+    "t": 16
+   },
+   "sort_order": 38
+  },
+  {
+   "slug": "premium-rosegold",
+   "name": "Rose Gold",
+   "category": "Eksklusif Premium",
+   "tier": "premium",
+   "painter": "foil",
+   "config": {
+    "colors": [
+     "#FBEFEA",
+     "#E8B4A0",
+     "#B76E79",
+     "#7A4A42"
+    ],
+    "t": 16
+   },
+   "sort_order": 39
+  },
+  {
+   "slug": "premium-aurora",
+   "name": "Aurora",
+   "category": "Eksklusif Premium",
+   "tier": "premium",
+   "painter": "sparkle",
+   "config": {
+    "colors": [
+     "#243B53",
+     "#8DBCE5",
+     "#C9C3F0",
+     "#FFFFFF"
+    ],
+    "t": 14
+   },
+   "sort_order": 40
+  },
+  {
+   "slug": "premium-pearl",
+   "name": "Mutiara",
+   "category": "Eksklusif Premium",
+   "tier": "premium",
+   "painter": "sparkle",
+   "config": {
+    "colors": [
+     "#F5F7FF",
+     "#C9C3F0",
+     "#8DBCE5",
+     "#243B53"
+    ],
+    "t": 14
+   },
+   "sort_order": 41
+  }
+ ],
+ "stickers": [
+  {
+   "slug": "heart-pink",
+   "name": "Hati Pink",
+   "category": "Hati",
+   "tier": "free",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M50 88C20 66 8 46 8 30 8 16 19 8 31 8c9 0 16 5 19 12 3-7 10-12 19-12 12 0 23 8 23 22 0 16-12 36-42 58z\" fill=\"#F48FB1\"/><path d=\"M24 24c3-6 9-8 14-6\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+   "sort_order": 0
+  },
+  {
+   "slug": "heart-red",
+   "name": "Hati Merah",
+   "category": "Hati",
+   "tier": "free",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M50 88C20 66 8 46 8 30 8 16 19 8 31 8c9 0 16 5 19 12 3-7 10-12 19-12 12 0 23 8 23 22 0 16-12 36-42 58z\" fill=\"#E53958\"/><path d=\"M24 24c3-6 9-8 14-6\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+   "sort_order": 1
+  },
+  {
+   "slug": "heart-blue",
+   "name": "Hati Biru",
+   "category": "Hati",
+   "tier": "free",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M50 88C20 66 8 46 8 30 8 16 19 8 31 8c9 0 16 5 19 12 3-7 10-12 19-12 12 0 23 8 23 22 0 16-12 36-42 58z\" fill=\"#5B9BD5\"/><path d=\"M24 24c3-6 9-8 14-6\" stroke=\"#fff\" stroke-opacity=\".7\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+   "sort_order": 2
+  },
+  {
+   "slug": "heart-double",
+   "name": "Hati Ganda",
+   "category": "Hati",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><g transform=\"translate(4 10) scale(.66)\"><path d=\"M50 88C20 66 8 46 8 30 8 16 19 8 31 8c9 0 16 5 19 12 3-7 10-12 19-12 12 0 23 8 23 22 0 16-12 36-42 58z\" fill=\"#F06292\"/></g><g transform=\"translate(36 24) scale(.6)\"><path d=\"M50 88C20 66 8 46 8 30 8 16 19 8 31 8c9 0 16 5 19 12 3-7 10-12 19-12 12 0 23 8 23 22 0 16-12 36-42 58z\" fill=\"#CE93D8\"/></g></svg>",
+   "sort_order": 3
+  },
+  {
+   "slug": "heart-sparkle",
+   "name": "Hati Berkilau",
+   "category": "Hati",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><g transform=\"scale(.9) translate(2 6)\"><path d=\"M50 88C20 66 8 46 8 30 8 16 19 8 31 8c9 0 16 5 19 12 3-7 10-12 19-12 12 0 23 8 23 22 0 16-12 36-42 58z\" fill=\"#FF8FB1\"/></g><path d=\"M50 4C54 36 64 46 96 50 64 54 54 64 50 96 46 64 36 54 4 50 36 46 46 36 50 4z\" fill=\"#fff\" transform=\"translate(62 4) scale(.3)\"/></svg>",
+   "sort_order": 4
+  },
+  {
+   "slug": "daisy",
+   "name": "Daisy",
+   "category": "Bunga",
+   "tier": "free",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><ellipse cx=\"50\" cy=\"28\" rx=\"8\" ry=\"16.12\" fill=\"#fff\" stroke=\"#E3ECF5\" transform=\"rotate(0 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"8\" ry=\"16.12\" fill=\"#fff\" stroke=\"#E3ECF5\" transform=\"rotate(36 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"8\" ry=\"16.12\" fill=\"#fff\" stroke=\"#E3ECF5\" transform=\"rotate(72 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"8\" ry=\"16.12\" fill=\"#fff\" stroke=\"#E3ECF5\" transform=\"rotate(108 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"8\" ry=\"16.12\" fill=\"#fff\" stroke=\"#E3ECF5\" transform=\"rotate(144 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"8\" ry=\"16.12\" fill=\"#fff\" stroke=\"#E3ECF5\" transform=\"rotate(180 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"8\" ry=\"16.12\" fill=\"#fff\" stroke=\"#E3ECF5\" transform=\"rotate(216 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"8\" ry=\"16.12\" fill=\"#fff\" stroke=\"#E3ECF5\" transform=\"rotate(252 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"8\" ry=\"16.12\" fill=\"#fff\" stroke=\"#E3ECF5\" transform=\"rotate(288 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"8\" ry=\"16.12\" fill=\"#fff\" stroke=\"#E3ECF5\" transform=\"rotate(324 50 50)\"/><circle cx=\"50\" cy=\"50\" r=\"12\" fill=\"#FFC83D\"/></svg>",
+   "sort_order": 5
+  },
+  {
+   "slug": "sakura",
+   "name": "Sakura",
+   "category": "Bunga",
+   "tier": "free",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><ellipse cx=\"50\" cy=\"28\" rx=\"15\" ry=\"17.36\" fill=\"#F9B8CE\" stroke=\"none\" transform=\"rotate(0 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"15\" ry=\"17.36\" fill=\"#F9B8CE\" stroke=\"none\" transform=\"rotate(72 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"15\" ry=\"17.36\" fill=\"#F9B8CE\" stroke=\"none\" transform=\"rotate(144 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"15\" ry=\"17.36\" fill=\"#F9B8CE\" stroke=\"none\" transform=\"rotate(216 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"15\" ry=\"17.36\" fill=\"#F9B8CE\" stroke=\"none\" transform=\"rotate(288 50 50)\"/><circle cx=\"50\" cy=\"50\" r=\"12\" fill=\"#E8648B\"/></svg>",
+   "sort_order": 6
+  },
+  {
+   "slug": "tulip",
+   "name": "Tulip",
+   "category": "Bunga",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M50 90V52\" stroke=\"#4CAF50\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M50 78c10-4 16-10 18-18-10 0-16 6-18 18z\" fill=\"#66BB6A\"/><path d=\"M30 20c0 22 8 36 20 36s20-14 20-36c-8 4-12 0-20-8-8 8-12 12-20 8z\" fill=\"#F06292\"/></svg>",
+   "sort_order": 7
+  },
+  {
+   "slug": "sunflower",
+   "name": "Bunga Matahari",
+   "category": "Bunga",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"18.6\" fill=\"#FFC83D\" stroke=\"none\" transform=\"rotate(0 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"18.6\" fill=\"#FFC83D\" stroke=\"none\" transform=\"rotate(25.714285714285715 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"18.6\" fill=\"#FFC83D\" stroke=\"none\" transform=\"rotate(51.42857142857143 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"18.6\" fill=\"#FFC83D\" stroke=\"none\" transform=\"rotate(77.14285714285714 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"18.6\" fill=\"#FFC83D\" stroke=\"none\" transform=\"rotate(102.85714285714286 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"18.6\" fill=\"#FFC83D\" stroke=\"none\" transform=\"rotate(128.57142857142858 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"18.6\" fill=\"#FFC83D\" stroke=\"none\" transform=\"rotate(154.28571428571428 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"18.6\" fill=\"#FFC83D\" stroke=\"none\" transform=\"rotate(180 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"18.6\" fill=\"#FFC83D\" stroke=\"none\" transform=\"rotate(205.71428571428572 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"18.6\" fill=\"#FFC83D\" stroke=\"none\" transform=\"rotate(231.42857142857144 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"18.6\" fill=\"#FFC83D\" stroke=\"none\" transform=\"rotate(257.14285714285717 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"18.6\" fill=\"#FFC83D\" stroke=\"none\" transform=\"rotate(282.8571428571429 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"18.6\" fill=\"#FFC83D\" stroke=\"none\" transform=\"rotate(308.57142857142856 50 50)\"/><ellipse cx=\"50\" cy=\"28\" rx=\"9\" ry=\"18.6\" fill=\"#FFC83D\" stroke=\"none\" transform=\"rotate(334.2857142857143 50 50)\"/><circle cx=\"50\" cy=\"50\" r=\"12\" fill=\"#6D4C41\"/></svg>",
+   "sort_order": 8
+  },
+  {
+   "slug": "rose",
+   "name": "Mawar",
+   "category": "Bunga",
+   "tier": "premium",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"36\" fill=\"#E53958\"/><path d=\"M50 22c16 0 26 12 22 26-3 10-14 14-22 10-10-4-10-18 0-20 8-1 10 8 4 10\" stroke=\"#FFB3C1\" stroke-width=\"4\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+   "sort_order": 9
+  },
+  {
+   "slug": "star-yellow",
+   "name": "Bintang Emas",
+   "category": "Bintang",
+   "tier": "free",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><polygon points=\"50.0,6.0 61.2,34.6 91.8,36.4 68.1,55.9 75.9,85.6 50.0,69.0 24.1,85.6 31.9,55.9 8.2,36.4 38.8,34.6\" fill=\"#FFC83D\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+   "sort_order": 10
+  },
+  {
+   "slug": "star-blue",
+   "name": "Bintang Biru",
+   "category": "Bintang",
+   "tier": "free",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><polygon points=\"50.0,6.0 61.2,34.6 91.8,36.4 68.1,55.9 75.9,85.6 50.0,69.0 24.1,85.6 31.9,55.9 8.2,36.4 38.8,34.6\" fill=\"#5B9BD5\" stroke=\"#fff\" stroke-width=\"3\" stroke-linejoin=\"round\"/></svg>",
+   "sort_order": 11
+  },
+  {
+   "slug": "sparkle-gold",
+   "name": "Kilau Emas",
+   "category": "Bintang",
+   "tier": "free",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M50 4C54 36 64 46 96 50 64 54 54 64 50 96 46 64 36 54 4 50 36 46 46 36 50 4z\" fill=\"#FFC83D\"/></svg>",
+   "sort_order": 12
+  },
+  {
+   "slug": "twinkle",
+   "name": "Gemerlap",
+   "category": "Bintang",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M50 4C54 36 64 46 96 50 64 54 54 64 50 96 46 64 36 54 4 50 36 46 46 36 50 4z\" fill=\"#8DBCE5\"/><path d=\"M50 4C54 36 64 46 96 50 64 54 54 64 50 96 46 64 36 54 4 50 36 46 46 36 50 4z\" fill=\"#fff\" transform=\"translate(32 32) scale(.36)\"/></svg>",
+   "sort_order": 13
+  },
+  {
+   "slug": "star-burst",
+   "name": "Ledakan Bintang",
+   "category": "Bintang",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><polygon points=\"50.0,4.0 57.8,21.0 73.0,10.2 71.2,28.8 89.8,27.0 79.0,42.2 96.0,50.0 79.0,57.8 89.8,73.0 71.2,71.2 73.0,89.8 57.8,79.0 50.0,96.0 42.2,79.0 27.0,89.8 28.8,71.2 10.2,73.0 21.0,57.8 4.0,50.0 21.0,42.2 10.2,27.0 28.8,28.8 27.0,10.2 42.2,21.0\" fill=\"#F7B6CE\"/><polygon points=\"50.0,16.0 55.7,28.7 67.0,20.6 65.6,34.4 79.4,33.0 71.3,44.3 84.0,50.0 71.3,55.7 79.4,67.0 65.6,65.6 67.0,79.4 55.7,71.3 50.0,84.0 44.3,71.3 33.0,79.4 34.4,65.6 20.6,67.0 28.7,55.7 16.0,50.0 28.7,44.3 20.6,33.0 34.4,34.4 33.0,20.6 44.3,28.7\" fill=\"#fff\"/></svg>",
+   "sort_order": 14
+  },
+  {
+   "slug": "smiley",
+   "name": "Senyum",
+   "category": "Imut",
+   "tier": "free",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"#FFD54F\"/><circle cx=\"36\" cy=\"42\" r=\"5\" fill=\"#243B53\"/><circle cx=\"64\" cy=\"42\" r=\"5\" fill=\"#243B53\"/><path d=\"M30 58q20 22 40 0\" stroke=\"#243B53\" stroke-width=\"5\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+   "sort_order": 15
+  },
+  {
+   "slug": "cat",
+   "name": "Kucing",
+   "category": "Imut",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M18 40L22 8l22 16zM82 40L78 8 56 24z\" fill=\"#FFE0B2\"/><circle cx=\"50\" cy=\"56\" r=\"34\" fill=\"#FFE0B2\"/><path d=\"M28 70h-14M28 74l-12 6M72 70h14M72 74l12 6\" stroke=\"#243B53\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"38\" cy=\"54\" r=\"4\" fill=\"#243B53\"/><circle cx=\"62\" cy=\"54\" r=\"4\" fill=\"#243B53\"/><circle cx=\"30\" cy=\"64\" r=\"6\" fill=\"#FF9EB5\" opacity=\".7\"/><circle cx=\"70\" cy=\"64\" r=\"6\" fill=\"#FF9EB5\" opacity=\".7\"/><path d=\"M44 66q6 6 12 0\" stroke=\"#243B53\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+   "sort_order": 16
+  },
+  {
+   "slug": "bear",
+   "name": "Beruang",
+   "category": "Imut",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><circle cx=\"24\" cy=\"26\" r=\"14\" fill=\"#C69C6D\"/><circle cx=\"76\" cy=\"26\" r=\"14\" fill=\"#C69C6D\"/><circle cx=\"50\" cy=\"56\" r=\"34\" fill=\"#C69C6D\"/><ellipse cx=\"50\" cy=\"66\" rx=\"12\" ry=\"9\" fill=\"#E8CFA8\"/><circle cx=\"38\" cy=\"54\" r=\"4\" fill=\"#243B53\"/><circle cx=\"62\" cy=\"54\" r=\"4\" fill=\"#243B53\"/><circle cx=\"30\" cy=\"64\" r=\"6\" fill=\"#FF9EB5\" opacity=\".7\"/><circle cx=\"70\" cy=\"64\" r=\"6\" fill=\"#FF9EB5\" opacity=\".7\"/><path d=\"M44 66q6 6 12 0\" stroke=\"#243B53\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+   "sort_order": 17
+  },
+  {
+   "slug": "bunny",
+   "name": "Kelinci",
+   "category": "Imut",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><ellipse cx=\"36\" cy=\"22\" rx=\"9\" ry=\"22\" fill=\"#fff\" stroke=\"#E3ECF5\" stroke-width=\"2\"/><ellipse cx=\"64\" cy=\"22\" rx=\"9\" ry=\"22\" fill=\"#fff\" stroke=\"#E3ECF5\" stroke-width=\"2\"/><circle cx=\"50\" cy=\"56\" r=\"34\" fill=\"#fff\"/><circle cx=\"38\" cy=\"54\" r=\"4\" fill=\"#243B53\"/><circle cx=\"62\" cy=\"54\" r=\"4\" fill=\"#243B53\"/><circle cx=\"30\" cy=\"64\" r=\"6\" fill=\"#FF9EB5\" opacity=\".7\"/><circle cx=\"70\" cy=\"64\" r=\"6\" fill=\"#FF9EB5\" opacity=\".7\"/><path d=\"M44 66q6 6 12 0\" stroke=\"#243B53\" stroke-width=\"3\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+   "sort_order": 18
+  },
+  {
+   "slug": "cloud",
+   "name": "Awan",
+   "category": "Imut",
+   "tier": "free",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M26 74a18 18 0 010-36 22 22 0 0142-6 18 18 0 0112 34 14 14 0 01-6 8z\" fill=\"#fff\" stroke=\"#CFE5FA\" stroke-width=\"4\"/></svg>",
+   "sort_order": 19
+  },
+  {
+   "slug": "rainbow",
+   "name": "Pelangi",
+   "category": "Imut",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M10 78a40 40 0 0180 0\" transform=\"translate(0 0)\" stroke=\"#EF5350\" stroke-width=\"7\" fill=\"none\"/><path d=\"M17 78a33 33 0 0166 0\" transform=\"translate(0 0)\" stroke=\"#FFA726\" stroke-width=\"7\" fill=\"none\"/><path d=\"M24 78a26 26 0 0152 0\" transform=\"translate(0 0)\" stroke=\"#FFEE58\" stroke-width=\"7\" fill=\"none\"/><path d=\"M31 78a19 19 0 0138 0\" transform=\"translate(0 0)\" stroke=\"#66BB6A\" stroke-width=\"7\" fill=\"none\"/><path d=\"M38 78a12 12 0 0124 0\" transform=\"translate(0 0)\" stroke=\"#42A5F5\" stroke-width=\"7\" fill=\"none\"/></svg>",
+   "sort_order": 20
+  },
+  {
+   "slug": "balloon-red",
+   "name": "Balon Merah",
+   "category": "Ulang Tahun",
+   "tier": "free",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M50 8C30 8 20 24 20 40c0 20 18 34 30 38 12-4 30-18 30-38C80 24 70 8 50 8z\" fill=\"#E53958\"/><path d=\"M50 78l-5 8h10z\" fill=\"#E53958\"/><path d=\"M50 86c-8 6 8 8 0 14\" stroke=\"#526A80\" stroke-width=\"2\" fill=\"none\"/><path d=\"M34 22c4-6 10-8 15-8\" stroke=\"#fff\" stroke-opacity=\".6\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+   "sort_order": 21
+  },
+  {
+   "slug": "balloon-blue",
+   "name": "Balon Biru",
+   "category": "Ulang Tahun",
+   "tier": "free",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M50 8C30 8 20 24 20 40c0 20 18 34 30 38 12-4 30-18 30-38C80 24 70 8 50 8z\" fill=\"#5B9BD5\"/><path d=\"M50 78l-5 8h10z\" fill=\"#5B9BD5\"/><path d=\"M50 86c-8 6 8 8 0 14\" stroke=\"#526A80\" stroke-width=\"2\" fill=\"none\"/><path d=\"M34 22c4-6 10-8 15-8\" stroke=\"#fff\" stroke-opacity=\".6\" stroke-width=\"5\" stroke-linecap=\"round\" fill=\"none\"/></svg>",
+   "sort_order": 22
+  },
+  {
+   "slug": "gift",
+   "name": "Kado",
+   "category": "Ulang Tahun",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><rect x=\"14\" y=\"40\" width=\"72\" height=\"48\" rx=\"6\" fill=\"#F06292\"/><rect x=\"10\" y=\"30\" width=\"80\" height=\"16\" rx=\"5\" fill=\"#F8A5C2\"/><rect x=\"45\" y=\"30\" width=\"10\" height=\"58\" fill=\"#FFD54F\"/><path d=\"M50 30c-14-18-26-6-14 0zM50 30c14-18 26-6 14 0z\" fill=\"#FFD54F\"/></svg>",
+   "sort_order": 23
+  },
+  {
+   "slug": "cake",
+   "name": "Kue Ulang Tahun",
+   "category": "Ulang Tahun",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><rect x=\"16\" y=\"52\" width=\"68\" height=\"34\" rx=\"6\" fill=\"#F8A5C2\"/><path d=\"M16 62q9 10 17 0t17 0 17 0 17 0v-6H16z\" fill=\"#fff\"/><rect x=\"47\" y=\"30\" width=\"6\" height=\"22\" fill=\"#8DBCE5\"/><path d=\"M50 14c6 6 4 12 0 14-4-2-6-8 0-14z\" fill=\"#FFB300\"/></svg>",
+   "sort_order": 24
+  },
+  {
+   "slug": "party-hat",
+   "name": "Topi Pesta",
+   "category": "Ulang Tahun",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M50 10L82 88H18z\" fill=\"#8DBCE5\"/><path d=\"M38 52l24 8M30 72l40 8\" stroke=\"#fff\" stroke-width=\"5\"/><circle cx=\"50\" cy=\"10\" r=\"7\" fill=\"#F7B6CE\"/></svg>",
+   "sort_order": 25
+  },
+  {
+   "slug": "confetti-burst",
+   "name": "Ledakan Konfeti",
+   "category": "Ulang Tahun",
+   "tier": "premium",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><rect x=\"14\" y=\"20\" width=\"9\" height=\"16\" rx=\"2\" fill=\"#F06292\" transform=\"rotate(0 18 28)\"/><circle cx=\"80\" cy=\"72\" r=\"5\" fill=\"#F06292\"/><rect x=\"31\" y=\"49\" width=\"9\" height=\"16\" rx=\"2\" fill=\"#4FC3F7\" transform=\"rotate(37 35 57)\"/><circle cx=\"65\" cy=\"59\" r=\"5\" fill=\"#4FC3F7\"/><rect x=\"48\" y=\"28\" width=\"9\" height=\"16\" rx=\"2\" fill=\"#FFD54F\" transform=\"rotate(74 52 36)\"/><circle cx=\"50\" cy=\"46\" r=\"5\" fill=\"#FFD54F\"/><rect x=\"65\" y=\"57\" width=\"9\" height=\"16\" rx=\"2\" fill=\"#81C784\" transform=\"rotate(111 69 65)\"/><circle cx=\"35\" cy=\"33\" r=\"5\" fill=\"#81C784\"/><rect x=\"82\" y=\"36\" width=\"9\" height=\"16\" rx=\"2\" fill=\"#BA68C8\" transform=\"rotate(148 86 44)\"/><circle cx=\"20\" cy=\"60\" r=\"5\" fill=\"#BA68C8\"/></svg>",
+   "sort_order": 26
+  },
+  {
+   "slug": "ribbon-bow",
+   "name": "Pita",
+   "category": "Cinta",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M50 50L16 30v40zM50 50l34-20v40z\" fill=\"#F06292\"/><circle cx=\"50\" cy=\"50\" r=\"9\" fill=\"#EC407A\"/><path d=\"M44 58l-8 28 14-8 14 8-8-28\" fill=\"#F8A5C2\"/></svg>",
+   "sort_order": 27
+  },
+  {
+   "slug": "cupid-arrow",
+   "name": "Panah Cupid",
+   "category": "Cinta",
+   "tier": "premium",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><g transform=\"translate(8 8) scale(.78)\"><path d=\"M50 88C20 66 8 46 8 30 8 16 19 8 31 8c9 0 16 5 19 12 3-7 10-12 19-12 12 0 23 8 23 22 0 16-12 36-42 58z\" fill=\"#E53958\"/></g><path d=\"M8 92L92 8\" stroke=\"#8D6E63\" stroke-width=\"5\" stroke-linecap=\"round\"/><path d=\"M92 8l-4 20-16-16zM8 92l4-20 16 16z\" fill=\"#8DBCE5\"/></svg>",
+   "sort_order": 28
+  },
+  {
+   "slug": "love-letter",
+   "name": "Surat Cinta",
+   "category": "Cinta",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><rect x=\"10\" y=\"26\" width=\"80\" height=\"52\" rx=\"6\" fill=\"#fff\" stroke=\"#CFE5FA\" stroke-width=\"3\"/><path d=\"M12 30l38 28 38-28\" stroke=\"#CFE5FA\" stroke-width=\"3\" fill=\"none\"/><g transform=\"translate(40 44) scale(.2)\"><path d=\"M50 88C20 66 8 46 8 30 8 16 19 8 31 8c9 0 16 5 19 12 3-7 10-12 19-12 12 0 23 8 23 22 0 16-12 36-42 58z\" fill=\"#E53958\"/></g></svg>",
+   "sort_order": 29
+  },
+  {
+   "slug": "kiss-mark",
+   "name": "Cium",
+   "category": "Cinta",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M12 50c12-18 24-16 38-8 14-8 26-10 38 8-12 24-26 30-38 30S24 74 12 50z\" fill=\"#E53958\"/><path d=\"M14 50q36 8 72 0\" stroke=\"#B71C3A\" stroke-width=\"3\" fill=\"none\"/></svg>",
+   "sort_order": 30
+  },
+  {
+   "slug": "leaf",
+   "name": "Daun",
+   "category": "Alam",
+   "tier": "free",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M16 84C10 40 40 12 88 12c0 48-26 76-64 70z\" fill=\"#66BB6A\"/><path d=\"M16 84L62 38\" stroke=\"#2E7D32\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>",
+   "sort_order": 31
+  },
+  {
+   "slug": "sun",
+   "name": "Matahari",
+   "category": "Alam",
+   "tier": "free",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><g stroke=\"#FFB300\" stroke-width=\"6\" stroke-linecap=\"round\"><line x1=\"50\" y1=\"8\" x2=\"50\" y2=\"20\" transform=\"rotate(0 50 50)\"/><line x1=\"50\" y1=\"8\" x2=\"50\" y2=\"20\" transform=\"rotate(36 50 50)\"/><line x1=\"50\" y1=\"8\" x2=\"50\" y2=\"20\" transform=\"rotate(72 50 50)\"/><line x1=\"50\" y1=\"8\" x2=\"50\" y2=\"20\" transform=\"rotate(108 50 50)\"/><line x1=\"50\" y1=\"8\" x2=\"50\" y2=\"20\" transform=\"rotate(144 50 50)\"/><line x1=\"50\" y1=\"8\" x2=\"50\" y2=\"20\" transform=\"rotate(180 50 50)\"/><line x1=\"50\" y1=\"8\" x2=\"50\" y2=\"20\" transform=\"rotate(216 50 50)\"/><line x1=\"50\" y1=\"8\" x2=\"50\" y2=\"20\" transform=\"rotate(252 50 50)\"/><line x1=\"50\" y1=\"8\" x2=\"50\" y2=\"20\" transform=\"rotate(288 50 50)\"/><line x1=\"50\" y1=\"8\" x2=\"50\" y2=\"20\" transform=\"rotate(324 50 50)\"/></g><circle cx=\"50\" cy=\"50\" r=\"26\" fill=\"#FFD54F\"/></svg>",
+   "sort_order": 32
+  },
+  {
+   "slug": "moon",
+   "name": "Bulan",
+   "category": "Alam",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M64 10a40 40 0 100 80A34 34 0 0164 10z\" fill=\"#FFE082\"/><circle cx=\"76\" cy=\"26\" r=\"3\" fill=\"#fff\"/><circle cx=\"84\" cy=\"48\" r=\"2\" fill=\"#fff\"/></svg>",
+   "sort_order": 33
+  },
+  {
+   "slug": "butterfly",
+   "name": "Kupu-kupu",
+   "category": "Alam",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M50 50C34 14 8 20 14 44c3 12 18 14 36 6zM50 50C66 14 92 20 86 44c-3 12-18 14-36 6z\" fill=\"#8DBCE5\"/><path d=\"M50 52C32 56 22 78 36 86c8 4 14-8 14-34zM50 52c18 4 28 26 14 34-8 4-14-8-14-34z\" fill=\"#C9C3F0\"/><path d=\"M50 36v34\" stroke=\"#243B53\" stroke-width=\"4\" stroke-linecap=\"round\"/></svg>",
+   "sort_order": 34
+  },
+  {
+   "slug": "crown",
+   "name": "Mahkota",
+   "category": "Dekoratif",
+   "tier": "premium",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M12 76L8 28l26 22 16-30 16 30 26-22-4 48z\" fill=\"#FFC83D\" stroke=\"#E0A800\" stroke-width=\"3\" stroke-linejoin=\"round\"/><rect x=\"12\" y=\"76\" width=\"76\" height=\"10\" rx=\"3\" fill=\"#E0A800\"/><circle cx=\"50\" cy=\"60\" r=\"5\" fill=\"#E53958\"/></svg>",
+   "sort_order": 35
+  },
+  {
+   "slug": "banner",
+   "name": "Pita Banner",
+   "category": "Dekoratif",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M8 34h84v32H8z\" fill=\"#5B9BD5\"/><path d=\"M8 40l-6 10 6 10zM92 40l6 10-6 10z\" fill=\"#326FA6\"/><path d=\"M12 70l14-6v12zM88 70l-14-6v12z\" fill=\"#243B53\" opacity=\".4\"/></svg>",
+   "sort_order": 36
+  },
+  {
+   "slug": "camera",
+   "name": "Kamera",
+   "category": "Dekoratif",
+   "tier": "free",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><rect x=\"10\" y=\"28\" width=\"80\" height=\"54\" rx=\"10\" fill=\"#326FA6\"/><rect x=\"34\" y=\"20\" width=\"24\" height=\"12\" rx=\"4\" fill=\"#243B53\"/><circle cx=\"50\" cy=\"55\" r=\"19\" fill=\"#CFE5FA\"/><circle cx=\"50\" cy=\"55\" r=\"11\" fill=\"#243B53\"/><circle cx=\"78\" cy=\"38\" r=\"3\" fill=\"#fff\"/></svg>",
+   "sort_order": 37
+  },
+  {
+   "slug": "sparkles-trio",
+   "name": "Tiga Kilau",
+   "category": "Dekoratif",
+   "tier": "premium",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M50 4C54 36 64 46 96 50 64 54 54 64 50 96 46 64 36 54 4 50 36 46 46 36 50 4z\" fill=\"#FFC83D\" transform=\"translate(22 18) scale(.6)\"/><path d=\"M50 4C54 36 64 46 96 50 64 54 54 64 50 96 46 64 36 54 4 50 36 46 46 36 50 4z\" fill=\"#8DBCE5\" transform=\"translate(4 4) scale(.28)\"/><path d=\"M50 4C54 36 64 46 96 50 64 54 54 64 50 96 46 64 36 54 4 50 36 46 46 36 50 4z\" fill=\"#F7B6CE\" transform=\"translate(66 62) scale(.3)\"/></svg>",
+   "sort_order": 38
+  },
+  {
+   "slug": "bubble-hi",
+   "name": "Balon Chat",
+   "category": "Dekoratif",
+   "tier": "free",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M12 18h76a6 6 0 016 6v38a6 6 0 01-6 6H46L28 90V68H12a6 6 0 01-6-6V24a6 6 0 016-6z\" fill=\"#fff\" stroke=\"#326FA6\" stroke-width=\"4\"/><text x=\"50\" y=\"52\" text-anchor=\"middle\" font-family=\"Arial,sans-serif\" font-weight=\"700\" font-size=\"26\" fill=\"#326FA6\">Hai!</text></svg>",
+   "sort_order": 39
+  },
+  {
+   "slug": "snowflake",
+   "name": "Kepingan Salju",
+   "category": "Musiman",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><g stroke=\"#8DBCE5\" stroke-width=\"6\" stroke-linecap=\"round\" fill=\"none\"><g transform=\"rotate(0 50 50)\"><line x1=\"50\" y1=\"8\" x2=\"50\" y2=\"92\"/><path d=\"M40 20l10 10 10-10M40 80l10-10 10 10\"/></g><g transform=\"rotate(60 50 50)\"><line x1=\"50\" y1=\"8\" x2=\"50\" y2=\"92\"/><path d=\"M40 20l10 10 10-10M40 80l10-10 10 10\"/></g><g transform=\"rotate(120 50 50)\"><line x1=\"50\" y1=\"8\" x2=\"50\" y2=\"92\"/><path d=\"M40 20l10 10 10-10M40 80l10-10 10 10\"/></g></g></svg>",
+   "sort_order": 40
+  },
+  {
+   "slug": "pumpkin",
+   "name": "Labu",
+   "category": "Musiman",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><ellipse cx=\"50\" cy=\"58\" rx=\"38\" ry=\"30\" fill=\"#FB8C00\"/><ellipse cx=\"50\" cy=\"58\" rx=\"18\" ry=\"30\" fill=\"#F57C00\"/><path d=\"M48 28c0-8 4-14 12-16\" stroke=\"#558B2F\" stroke-width=\"6\" fill=\"none\" stroke-linecap=\"round\"/></svg>",
+   "sort_order": 41
+  },
+  {
+   "slug": "pine-tree",
+   "name": "Pohon Cemara",
+   "category": "Musiman",
+   "tier": "pro",
+   "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"200\" height=\"200\" viewBox=\"0 0 100 100\"><path d=\"M50 6L74 38H62l16 24H64l18 24H18l18-24H22l16-24H26z\" fill=\"#2E7D32\"/><rect x=\"44\" y=\"86\" width=\"12\" height=\"10\" fill=\"#6D4C41\"/><circle cx=\"50\" cy=\"20\" r=\"4\" fill=\"#FFD54F\"/><circle cx=\"40\" cy=\"58\" r=\"3.5\" fill=\"#E53958\"/><circle cx=\"60\" cy=\"74\" r=\"3.5\" fill=\"#FFD54F\"/></svg>",
+   "sort_order": 42
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+<?php
+
+// Dihasilkan dari scripts/lang-id.mjs
+return [
+    'required' => ':attribute wajib diisi.',
+    'required_if' => ':attribute wajib diisi.',
+    'email' => ':attribute harus berupa alamat email yang valid.',
+    'string' => ':attribute harus berupa teks.',
+    'max' => [
+        'string' => ':attribute maksimal :max karakter.',
+        'file' => 'Ukuran :attribute maksimal :max KB.',
+        'array' => ':attribute maksimal :max item.',
+        'numeric' => ':attribute maksimal :max.',
+    ],
+    'min' => [
+        'string' => ':attribute minimal :min karakter.',
+        'numeric' => ':attribute minimal :min.',
+    ],
+    'confirmed' => 'Konfirmasi :attribute tidak cocok.',
+    'unique' => ':attribute sudah dipakai.',
+    'in' => ':attribute yang dipilih tidak valid.',
+    'image' => ':attribute harus berupa gambar.',
+    'mimes' => ':attribute harus berformat: :values.',
+    'file' => ':attribute harus berupa file.',
+    'integer' => ':attribute harus berupa angka bulat.',
+    'numeric' => ':attribute harus berupa angka.',
+    'array' => ':attribute harus berupa daftar.',
+    'current_password' => 'Password saat ini salah.',
+    'boolean' => ':attribute harus benar atau salah.',
+    'password' => [
+        'letters' => ':attribute harus mengandung huruf.',
+        'mixed' => ':attribute harus mengandung huruf besar dan kecil.',
+        'numbers' => ':attribute harus mengandung angka.',
+        'symbols' => ':attribute harus mengandung simbol.',
+        'uncompromised' => ':attribute pernah bocor di internet. Pakai password lain ya.',
+    ],
+    'gte' => [
+        'numeric' => ':attribute minimal :value.',
+    ],
+    'between' => [
+        'numeric' => ':attribute harus antara :min dan :max.',
+    ],
+    'attributes' => [
+        'name' => 'Nama',
+        'email' => 'Email',
+        'password' => 'Password',
+        'current_password' => 'Password saat ini',
+        'password_confirmation' => 'Konfirmasi password',
+        'payment_method' => 'Metode pembayaran',
+        'bank_code' => 'Bank',
+        'image' => 'Gambar',
+        'price' => 'Harga',
+        'duration_days' => 'Durasi',
+        'features' => 'Fitur',
+        'layout' => 'Layout',
+        'frame' => 'Bingkai',
+        'filter' => 'Filter',
+        'format' => 'Format',
+        'quality' => 'Kualitas',
+        'admin_note' => 'Catatan admin',
+        'result' => 'Hasil',
+    ],
+];
